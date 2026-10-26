@@ -53,7 +53,7 @@ const About = () => {
 			<div className="flex gap-5 max-sm:flex-col-reverse">
 				<MotionDiv variants={fadeIn("right", "tween", 0.1, 1)}>
 					<p className="mt-4 max-w-3xl text-[18px] leading-[30px] text-secondary">
-						Me considero un apasionado <b>desarrollador full-stack junior</b>.
+						Me considero un apasionado <b>desarrollador full-stack</b>.
 						Mi devoción por la <b>tecnología</b> y mi <b>curiosidad innata</b>{" "}
 						me han llevado a adquirir conocimientos en diferentes áreas del
 						desarrollo web. Desde el <b>diseño de interfaces</b> hasta la
